@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "CANguru-Sniffer/1.0.0": {
+        "runtime": {
+          "CANguru-Sniffer.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CANguru-Sniffer/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
