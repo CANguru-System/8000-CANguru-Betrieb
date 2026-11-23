@@ -1,12 +1,12 @@
 ﻿CANguru - Stand der Dateien in diesem Repository
 
-Zusammengestellt: 19.11.2026 11:37
-Quelltext:        940cd83 2026-11-19 Light decoder 1.1: tick up to 100 s in steps of 0.5 s
+Zusammengestellt: 23.11.2026 11:02
+Quelltext:        2ccc978 2026-11-23 CV programming: explain that Motorola decoders can not be read
 
 Firmware
   Weiche und Formsignal   2.5   decoder-switch, decoder-signal
   LED-Signaldecoder       1.7   decoder-ledsignal
   Stromdecoder            2.3   decoder-power
   Rückmelder              2.3   decoder-feedback
-  Gebäudebeleuchtung      1.1   decoder-light
-  Bridge                  6.4   bridge
+  Gebäudebeleuchtung      1.2   decoder-light
+  Bridge                  6.7   bridge
