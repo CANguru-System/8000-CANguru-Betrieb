@@ -1,6 +1,6 @@
 # CANguru – Dateien für den Betrieb
 
-Dieses **private** Repository enthält alles, was der Rechner an der Modellbahn braucht – ohne Quelltexte:
+Dieses Repository enthält alles, was der Rechner an der Modellbahn braucht – ohne Quelltexte. Die Quelltexte stehen im Repository `1000-CANguru-Aktuelle-Version`.
 
 | Ordner | Inhalt |
 |---|---|
@@ -10,18 +10,18 @@ Dieses **private** Repository enthält alles, was der Rechner an der Modellbahn 
 | `programme/Sniffer` | der Sniffer (`CANguru-Sniffer.exe`) |
 | `VERSIONEN.txt` | Firmwareversionen und Stand des Quelltexts |
 
-> **Privat lassen!** Die Firmware enthält das Passwort des Update-WLANs der Bridge.
+> **Hinweis:** Die Firmware in diesem Repository verwendet für das Update-WLAN der Bridge ein festes Passwort, das für alle gleich ist. Wer die Firmware selbst baut, legt ein eigenes Passwort fest – dann müssen aber Bridge und alle Decoder mit der selbst gebauten Firmware laufen; Dateien von hier und eigene Dateien passen nicht zusammen.
 
 ## Einmal einrichten
 
 1. **.NET 10 Desktop Runtime** (Windows, x64) von Microsoft installieren – GUI, Flasher und Sniffer brauchen sie.
-2. **Repository holen.** Am einfachsten mit *GitHub Desktop*: anmelden, »Clone repository« → `CANguru-System/8000-CANguru-Betrieb`, Ordner z. B. `C:\CANguru-Betrieb`. Mit Git auf der Kommandozeile:
+2. **Repository holen.** Am einfachsten mit *GitHub Desktop*: »Clone repository« → `CANguru-System/8000-CANguru-Betrieb`, Ordner z. B. `C:\CANguru-Betrieb`. Mit Git auf der Kommandozeile:
 
    ```
    git clone https://github.com/CANguru-System/8000-CANguru-Betrieb.git C:\CANguru-Betrieb
    ```
 
-   Ohne Git geht es auch im Browser (angemeldet): »Code« → »Download ZIP« und entpacken.
+   Ohne Git geht es auch im Browser: »Code« → »Download ZIP« und entpacken.
 3. Die CANguru-GUI aus `programme\CANguru-GUI\CANguru-Server.exe` starten. Eine Verknüpfung auf dem Desktop ist praktisch.
 
 ## Aktualisieren
@@ -41,9 +41,9 @@ Die Daten, die die GUI an der Bahn anlegt – `decoders.json` (Namen der Decoder
 | LED-Signal | `decoder-ledsignal.bin` | `decoder-ledsignal-komplett.bin` |
 | Rückmelder | `decoder-feedback.bin` | `decoder-feedback-komplett.bin` |
 | Stromdecoder (Booster) | `decoder-power.bin` | `decoder-power-komplett.bin` |
-| Gebäudebeleuchtung | `decoder-light.bin` | `decoder-light-komplett.bin` |
+| Hausbeleuchtung | `decoder-light.bin` | `decoder-light-komplett.bin` |
 | Bridge | – | `bridge-komplett.bin` |
 
-- **Über Funk:** In der CANguru-GUI den Decoder wählen, Update starten, die passende Datei **ohne** `-komplett` wählen. Erst die Decoder aktualisieren, zuletzt die Bridge.
-- **Über USB:** Flasher starten, Anschluss wählen, die Datei **mit** `-komplett` wählen, »Flashen«. Die Einstellungen des Decoders bleiben erhalten.
+- **Über Funk:** In der CANguru-GUI den Decoder oder Decodertyp wählen und auf »OTA« klicken. Die GUI öffnet den Ordner `firmware` und markiert die passende Datei **ohne** `-komplett` schon; nur noch »Öffnen« klicken. Erst die Decoder aktualisieren, zuletzt die Bridge (über USB).
+- **Über USB:** Flasher starten, Anschluss wählen, die Datei **mit** `-komplett` wählen, »Flashen«. Im Protokoll steht nach der Auswahl in Klartext, für welches Gerät die Datei ist. Die Einstellungen des Decoders bleiben erhalten.
 - Welche Decoder eine ältere Firmware haben, zeigt die Decoderliste der GUI.
