@@ -1,7 +1,7 @@
 ﻿CANguru - Stand der Dateien in diesem Repository
 
-Zusammengestellt: 29.11.2026 13:55
-Quelltext:        7e52c69 2026-11-29 Warn when the Mobile Station reuses an mfx address
+Zusammengestellt: 29.11.2026 17:24
+Quelltext:        be6fe9a 2026-11-29 GUI: tell the user when the bridge does not answer
 
 Firmware
   Weiche und Formsignal   2.6   decoder-switch, decoder-signal
