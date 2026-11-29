@@ -1,7 +1,7 @@
 ﻿CANguru - Stand der Dateien in diesem Repository
 
-Zusammengestellt: 29.11.2026 11:49
-Quelltext:        dc01e6e 2026-11-29 Use plain German names in display, OTA dialog and flasher (Bridge 6.8)
+Zusammengestellt: 29.11.2026 13:13
+Quelltext:        b56372e 2026-11-29 Copies of the generated constants (Bridge 6.9)
 
 Firmware
   Weiche und Formsignal   2.6   decoder-switch, decoder-signal
@@ -9,4 +9,4 @@ Firmware
   Stromdecoder            2.3   decoder-power
   Rückmelder              2.3   decoder-feedback
   Hausbeleuchtung         1.2   decoder-light
-  Bridge                  6.8   bridge
+  Bridge                  6.9   bridge
