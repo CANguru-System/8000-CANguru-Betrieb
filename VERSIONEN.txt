@@ -1,12 +1,12 @@
 ﻿CANguru - Stand der Dateien in diesem Repository
 
-Zusammengestellt: 23.11.2026 11:02
-Quelltext:        2ccc978 2026-11-23 CV programming: explain that Motorola decoders can not be read
+Zusammengestellt: 29.11.2026 11:49
+Quelltext:        dc01e6e 2026-11-29 Use plain German names in display, OTA dialog and flasher (Bridge 6.8)
 
 Firmware
-  Weiche und Formsignal   2.5   decoder-switch, decoder-signal
-  LED-Signaldecoder       1.7   decoder-ledsignal
+  Weiche und Formsignal   2.6   decoder-switch, decoder-signal
+  LED-Signaldecoder       1.9   decoder-ledsignal
   Stromdecoder            2.3   decoder-power
   Rückmelder              2.3   decoder-feedback
-  Gebäudebeleuchtung      1.2   decoder-light
-  Bridge                  6.7   bridge
+  Hausbeleuchtung         1.2   decoder-light
+  Bridge                  6.8   bridge
