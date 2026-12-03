@@ -1,7 +1,7 @@
 ﻿CANguru - Stand der Dateien in diesem Repository
 
-Zusammengestellt: 29.11.2026 17:24
-Quelltext:        be6fe9a 2026-11-29 GUI: tell the user when the bridge does not answer
+Zusammengestellt: 03.12.2026 16:33
+Quelltext:        03394e9 2026-12-03 GUI: create lokomotive.cs2 on the first connection
 
 Firmware
   Weiche und Formsignal   2.6   decoder-switch, decoder-signal
