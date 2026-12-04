@@ -1,7 +1,7 @@
 ﻿CANguru - Stand der Dateien in diesem Repository
 
-Zusammengestellt: 04.12.2026 12:16
-Quelltext:        8f85ccd 2026-12-04 GUI: keep receiving after a network error
+Zusammengestellt: 04.12.2026 12:51
+Quelltext:        5fff098 2026-12-04 GUI: search the bridge in every network of the PC
 
 Firmware
   Weiche und Formsignal   2.6   decoder-switch, decoder-signal
