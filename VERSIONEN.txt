@@ -1,7 +1,7 @@
 ﻿CANguru - Stand der Dateien in diesem Repository
 
-Zusammengestellt: 04.12.2026 09:03
-Quelltext:        9bc23e1 2026-12-04 GUI: wake the track box until it answers, hint after 10 s
+Zusammengestellt: 04.12.2026 12:16
+Quelltext:        8f85ccd 2026-12-04 GUI: keep receiving after a network error
 
 Firmware
   Weiche und Formsignal   2.6   decoder-switch, decoder-signal
