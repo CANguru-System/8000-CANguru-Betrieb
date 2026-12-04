@@ -1,7 +1,7 @@
 ﻿CANguru - Stand der Dateien in diesem Repository
 
-Zusammengestellt: 03.12.2026 16:33
-Quelltext:        03394e9 2026-12-03 GUI: create lokomotive.cs2 on the first connection
+Zusammengestellt: 04.12.2026 09:03
+Quelltext:        9bc23e1 2026-12-04 GUI: wake the track box until it answers, hint after 10 s
 
 Firmware
   Weiche und Formsignal   2.6   decoder-switch, decoder-signal
