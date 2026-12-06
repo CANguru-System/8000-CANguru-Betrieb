@@ -24,6 +24,8 @@ Dieses Repository enthält alles, was der Rechner an der Modellbahn braucht – 
    Ohne Git geht es auch im Browser: »Code« → »Download ZIP« und entpacken.
 3. Die CANguru-GUI aus `programme\CANguru-GUI\CANguru-Server.exe` starten. Eine Verknüpfung auf dem Desktop ist praktisch.
 
+> **Netzwerk des PCs:** PC und Bridge müssen im selben Heimnetz hängen, der PC am besten über **nur eine** Verbindung (Kabel *oder* WLAN). Findet die GUI die Bridge nicht oder nur manchmal, prüfen Sie in einer PowerShell mit `Get-NetConnectionProfile` und `ipconfig /all`, ob der PC eine Adresse aus demselben Netz wie die Bridge hat (die ersten drei Zahlen gleich, z. B. 192.168.178.…). Typische Stolpersteine: Kabel **und** WLAN gleichzeitig, eine fest eingetragene Adresse am PC (»DHCP aktiviert: Nein«) oder die eingeschaltete Windows-Internetverbindungsfreigabe (Adresse 192.168.137.1). Ausführlich im Buch, Kapitel 6.
+
 ## Aktualisieren
 
 - **GitHub Desktop:** »Fetch origin« → »Pull origin«. Vorher **CANguru-GUI, Flasher und Sniffer schließen**, sonst sind ihre Dateien gesperrt.
