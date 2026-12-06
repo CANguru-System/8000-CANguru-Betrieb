@@ -1,7 +1,7 @@
 ﻿CANguru - Stand der Dateien in diesem Repository
 
-Zusammengestellt: 04.12.2026 12:51
-Quelltext:        5fff098 2026-12-04 GUI: search the bridge in every network of the PC
+Zusammengestellt: 06.12.2026 16:50
+Quelltext:        6e878dc 2026-12-06 GUI: bridge status from the bridge connection, not from the last decoder
 
 Firmware
   Weiche und Formsignal   2.6   decoder-switch, decoder-signal
